@@ -1,5 +1,16 @@
-nome = input("Digíte seu nome: ")
-idade = int(input("Digíte sua idade: "))
-cidade = input("Digíte sua cidade: ")
+num1 = float(input("Digíte um número: "))
+num2 = float(input("Digíte outro número: "))
 
-print(f"Seja bem-vindo(a) {nome}! {nome} nasceu em {cidade} e tem {idade}"
+soma = num1 + num2
+subtracao = num1 - num2
+multiplicacao = num1 * num2
+
+print(f"\nSoma: {soma}")
+print(f"\nSubtração: {subtracao}")
+print(f"\nMultiplicação: {multiplicacao}")
+
+if num2 != 0:
+    divisao = num1 / num2
+    print(f"Divisão: {divisao}")
+else:
+    print("Divisao: Não é possivel dividir por zero.")
